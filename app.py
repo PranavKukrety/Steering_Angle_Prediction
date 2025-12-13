@@ -20,7 +20,7 @@ def img_preprocess(img):
 # Load the trained model
 @st.cache_resource
 def load_model():
-    model_path = "/content/model.h5"  
+    model_path = "model.h5"  
     model = tf.keras.models.load_model(model_path)
     return model
 
